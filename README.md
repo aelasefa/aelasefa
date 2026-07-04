@@ -1,5 +1,3 @@
-# Hi there 👋
-
 🚀 **Software Developer @ 1337**  
 📊 Currently at **Intra Level 9.63**  
 
