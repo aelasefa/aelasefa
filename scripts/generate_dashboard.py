@@ -11,8 +11,8 @@ OUT=Path(__file__).resolve().parents[1]/"cards"
 OUT.mkdir(exist_ok=True)
 W=900
 P={
-    "dark": dict(bg="#0d1117",panel="#161b22",border="#30363d",fg="#e6edf3",muted="#a1adba",cyan="#22d3ee",purple="#a78bfa",green="#3fb950",amber="#e3b341",levels=["#21262d","#0e4429","#006d32","#26a641","#39d353"]),
-    "light": dict(bg="#ffffff",panel="#f6f8fa",border="#d0d7de",fg="#24292f",muted="#57606a",cyan="#087e98",purple="#6941c6",green="#1a7f37",amber="#946200",levels=["#ebedf0","#9be9a8","#40c463","#30a14e","#216e39"]),
+    "dark": dict(bg="#0d1117",panel="#161d27",border="#303b49",fg="#e6edf3",muted="#a4b0bf",accent="#8eb4dd",levels=["#212a36","#263e59","#3c5c80","#6088b2","#8eb4dd"]),
+    "light": dict(bg="#ffffff",panel="#f5f7fa",border="#d0d7e0",fg="#263444",muted="#536477",accent="#315f8a",levels=["#ebeff4","#cdddeb","#9bb6d0","#678db6","#315f8a"]),
 }
 SANS="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif"
 MONO="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
@@ -23,26 +23,26 @@ def rect(x,y,w,h,fill,stroke=None,r=10,extra=""):
 def text(x,y,t,p,sz=15,color=None,bold=False,mono=False,anchor="start"):
     return f'<text x="{x}" y="{y}" font-family="{MONO if mono else SANS}" font-size="{sz}" font-weight="{700 if bold else 400}" fill="{color or p["fg"]}" text-anchor="{anchor}">{esc(t)}</text>'
 def section(title,command,p,h,body,label=""):
-    header=f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{esc(title)}"><title>{esc(title)}</title><defs><linearGradient id="g"><stop stop-color="{p["cyan"]}"/><stop offset="1" stop-color="{p["purple"]}"/></linearGradient></defs>'
-    header+=rect(.5,.5,899,h-1,p["bg"],p["border"],15)+rect(12,1,876,3,"url(#g)",r=1)
-    for x,c in [(28,"#ff5f57"),(47,"#febc2e"),(66,"#28c840")]: header+=f'<circle cx="{x}" cy="30" r="5" fill="{c}"/>'
-    header+=text(87,35,"ayman@1337",p,13,p["green"],True,True)+text(190,35,":~$ "+command,p,13,p["muted"],False,True)
+    header=f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{esc(title)}"><title>{esc(title)}</title>'
+    header+=rect(.5,.5,899,h-1,p["bg"],p["border"],15)+rect(12,1,876,3,p["accent"],r=1)
+    for x,c in [(28,p["border"]),(47,p["muted"]),(66,p["accent"])]: header+=f'<circle cx="{x}" cy="30" r="5" fill="{c}"/>'
+    header+=text(87,35,"ayman@1337",p,13,p["accent"],True,True)+text(190,35,":~$ "+command,p,13,p["muted"],False,True)
     if label:header+=text(870,35,label,p,12,p["muted"],False,True,"end")
     return header+body+"</svg>\n"
 def tag(x,y,label,p,accent):
     wid=22+len(label)*7.7
-    return rect(x,y,wid,27,p["panel"],accent,13)+text(x+11,y+18,label,p,12,p["fg"],False,True),wid
+    return rect(x,y,wid,27,p["panel"],p["border"],13)+text(x+11,y+18,label,p,12,p["fg"],False,True),wid
 def hero(p):
-    b=text(32,102,"Ayman Elasefar",p,43,p["fg"],True)+text(34,139,"Software Engineering Student | Backend · DevOps · DevSecOps",p,20,"url(#g)",True)
+    b=text(32,102,"Ayman Elasefar",p,43,p["fg"],True)+text(34,139,"Software Engineering Student | Backend · DevOps · DevSecOps",p,20,p["accent"],True)
     b+=text(34,172,"I build reliable backend services and automate Linux and cloud infrastructure.",p,16,p["muted"])
     b+=text(34,196,"1337 School (42 Network) · Common Core completed.",p,16,p["muted"])
     x=34
     for i,t in enumerate(["AWS","Terraform","Ansible","Docker","Python","FastAPI","Linux"]):
-        s,w=tag(x,215,t,p,[p["cyan"],p["purple"]][i%2]);b+=s;x+=w+8
+        s,w=tag(x,215,t,p,p["accent"]);b+=s;x+=w+8
     return section("Ayman Elasefar, software engineering student, backend, DevOps and DevSecOps","whoami",p,266,b,"MOROCCO")
 def highlights(p):
     b=""
-    stats=[("6 months",["Professional","backend & DevOps","experience"],p["cyan"]),("Level 12",["42 Intra","academic progress"],p["purple"]),("Completed",["1337 / 42","Common Core"],p["green"]),("PFE",["Seeking six-month","engineering placement"],p["amber"])]
+    stats=[("6 months",["Professional","backend & DevOps","experience"],p["accent"]),("Level 12",["42 Intra","academic progress"],p["accent"]),("Completed",["1337 / 42","Common Core"],p["accent"]),("PFE",["Seeking six-month","engineering placement"],p["accent"])]
     for i,(big,ls,c) in enumerate(stats):
         x=26+i*214;b+=rect(x,57,204,112,p["panel"],p["border"],10)+rect(x+1,58,202,4,c,r=2)
         b+=text(x+14,94,big,p,25,c,True)
@@ -56,16 +56,16 @@ def experience(p):
     ]
     b='<path d="M43 77V309" stroke="'+p["border"]+'" stroke-width="2"/>'
     for i,(name,role,l1,l2) in enumerate(rows):
-        y=77+i*116;c=[p["cyan"],p["purple"],p["green"]][i]
+        y=77+i*116;c=p["accent"]
         b+=f'<circle cx="43" cy="{y}" r="7" fill="{p["bg"]}" stroke="{c}" stroke-width="3"/>'
         b+=text(64,y+6,name,p,21,p["fg"],True)+text(64,y+31,role,p,15,c,True)
         b+=text(64,y+55,l1,p,14,p["muted"])+text(64,y+76,l2,p,14,p["muted"])
     return section("Experience: Coditent, 1337 School, UM6P Explorer Program","git log --career",p,412,b,"EXPERIENCE & EDUCATION")
 def cloud(p):
     b=""
-    blocks=[("AWS CLOUD",["EC2 · ECR","VPC / network isolation","Application deployment","Infrastructure monitoring"],p["amber"]),
-            ("CONTAINER PLATFORMS",["Docker · Docker Compose","Nginx · MariaDB · WordPress","K3s / Kubernetes labs","Vagrant"],p["cyan"]),
-            ("INFRA AUTOMATION",["Terraform","Ansible","GitHub Actions workflows","Linux administration"],p["purple"])]
+    blocks=[("AWS CLOUD",["EC2 · ECR","VPC / network isolation","Application deployment","Infrastructure monitoring"],p["accent"]),
+            ("CONTAINER PLATFORMS",["Docker · Docker Compose","Nginx · MariaDB · WordPress","K3s / Kubernetes labs","Vagrant"],p["accent"]),
+            ("INFRA AUTOMATION",["Terraform","Ansible","GitHub Actions workflows","Linux administration"],p["accent"])]
     for i,(label,ls,c) in enumerate(blocks):
         x=26+i*286;b+=rect(x,57,276,166,p["panel"],p["border"],11)+rect(x+1,58,274,4,c,r=2)+text(x+15,86,label,p,14,c,True)
         for j,s in enumerate(ls):b+=text(x+15,112+j*23,"• "+s,p,14,p["fg"])
@@ -84,7 +84,7 @@ def toolbox(p):
     ]
     b=""
     for i,(name,ts) in enumerate(rows):
-        y=62+i*39;c=[p["cyan"],p["purple"],p["green"],p["amber"]][i%4]
+        y=62+i*39;c=p["accent"]
         b+=text(30,y+18,name,p,13,c,True,True);x=200
         for t in ts:
             s,w=tag(x,y,t,p,c);b+=s;x+=w+8
@@ -127,7 +127,7 @@ def streak(graph,p):
         if not n:break
         current+=1
     b=""
-    for i,(v,label,c) in enumerate([(f"{total:,}","Public contributions",p["cyan"]),(str(active),"Active days",p["purple"]),(str(current)+"d","Current streak",p["green"]),(str(best)+"d","Longest streak",p["amber"])]):
+    for i,(v,label,c) in enumerate([(f"{total:,}","Public contributions",p["accent"]),(str(active),"Active days",p["accent"]),(str(current)+"d","Current streak",p["accent"]),(str(best)+"d","Longest streak",p["accent"])]):
         x=26+i*214;b+=rect(x,57,204,100,p["panel"],p["border"],10)
         b+=text(x+14,101,v,p,29,c,True)+text(x+14,132,label,p,13,p["muted"])
     b+=text(26,179,"Source: public GitHub contribution calendar · Last observed "+graph[-1][0].isoformat(),p,12,p["muted"])
@@ -146,7 +146,7 @@ def snake(graph,p):
     path="M"+" L".join(pts)
     anim=""
     for i,r in enumerate([2.5,2.7,3.1,3.7]):
-        anim+=f'<circle cx="0" cy="0" r="{r}" fill="{p["purple"]}" opacity="0"><set attributeName="opacity" to="{.5+i*.15}" begin="{i*.08}s" dur="indefinite"/><animateMotion path="{path}" dur="28s" begin="{i*.08}s" repeatCount="indefinite"/></circle>'
+        anim+=f'<circle cx="0" cy="0" r="{r}" fill="{p["accent"]}" opacity="0"><set attributeName="opacity" to="{.5+i*.15}" begin="{i*.08}s" dur="indefinite"/><animateMotion path="{path}" dur="28s" begin="{i*.08}s" repeatCount="indefinite"/></circle>'
     b=cells+anim
     b+=text(45,192,"Public calendar · animated activity trail",p,12,p["muted"])
     for i,c in enumerate(p["levels"]):b+=rect(765+i*15,182,12,12,c,r=2)

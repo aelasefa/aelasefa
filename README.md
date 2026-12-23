@@ -7,9 +7,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
-  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-0E7490?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
+  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-334E68?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-334E68?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
+  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-334E68?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
 </p>
 
 <picture>
@@ -18,7 +18,7 @@
   <img src="./cards/impact-dark.svg" width="100%" alt="Highlights: six months of backend and DevOps professional experience, Level 12, Common Core completed, seeking a six-month PFE">
 </picture>
 
-### 👋 About me
+### About me
 
 - **Software engineering student at 1337 School (42 Network)** in Benguerir, with Common Core completed.
 - **Six months of backend and DevOps experience at Coditent**, working on application delivery, cloud infrastructure and observability.
@@ -44,19 +44,7 @@
   <img src="./cards/toolbox-dark.svg" width="100%" alt="Backend, databases, infrastructure, containers, delivery, observability, systems, security learning, and applied AI tools">
 </picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,prometheus,grafana,linux,nginx&amp;theme=light&amp;perline=10">
-    <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,prometheus,grafana,linux,nginx&amp;theme=dark&amp;perline=10" alt="AWS, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana, Linux, Nginx">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,nestjs,postgres,redis,c,cpp,go,bash,git&amp;theme=light&amp;perline=10">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,nestjs,postgres,redis,c,cpp,go,bash,git&amp;theme=dark&amp;perline=10" alt="Python, FastAPI, NestJS, PostgreSQL, Redis, C, C++, Go, Bash, Git">
-  </picture>
-</p>
-
-### ⚡ Featured projects
+### Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -68,14 +56,14 @@
 | [**Cub3D**](https://github.com/aelasefa/3D-game) | First-person maze rendering engine using raycasting. | C · MiniLibX · raycasting |
 | [**so_long**](https://github.com/aelasefa/so_long) | 2D tile-based game with map parsing and player movement. | C · MiniLibX |
 
-### 🎓 Education & training
+### Education & training
 
 **1337 School (42 Network), Benguerir** — Common Core completed, Intra Level 12.<br>
 **UM6P Explorer Program** — student entrepreneurship internship (June–September 2025).
 
 [![42 progress, Levi theme](https://badge.mediaplus.ma/levi/ayelasef)](https://github.com/oakoudad/badge42)
 
-### 📈 GitHub activity
+### GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg">
