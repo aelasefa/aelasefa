@@ -7,9 +7,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-334E68?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-334E68?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
-  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-334E68?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
+  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-363C44?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-363C44?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
+  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-363C44?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
 </p>
 
 <picture>
@@ -60,8 +60,6 @@
 
 **1337 School (42 Network), Benguerir** — Common Core completed, Intra Level 12.<br>
 **UM6P Explorer Program** — student entrepreneurship internship (June–September 2025).
-
-[![42 progress, Levi theme](https://badge.mediaplus.ma/levi/ayelasef)](https://github.com/oakoudad/badge42)
 
 ### GitHub activity
 
