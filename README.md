@@ -7,9 +7,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-363C44?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-363C44?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
-  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-363C44?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
+  <a href="https://www.linkedin.com/in/ayelasef/"><img src="https://img.shields.io/badge/LinkedIn-365D87?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/aelasefa?tab=repositories"><img src="https://img.shields.io/badge/Projects-365D87?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects"></a>
+  <a href="https://github.com/aelasefa/coditent"><img src="https://img.shields.io/badge/Coditent-365D87?style=for-the-badge&amp;logoColor=white" alt="Coditent"></a>
 </p>
 
 <picture>

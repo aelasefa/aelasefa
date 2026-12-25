@@ -11,8 +11,8 @@ OUT=Path(__file__).resolve().parents[1]/"cards"
 OUT.mkdir(exist_ok=True)
 W=900
 P={
-    "dark": dict(bg="#0d1117",panel="#161b22",border="#30363d",fg="#e6edf3",muted="#a1a7ae",accent="#8c939d",levels=["#21262d","#343a43","#535b65","#747d88","#a1a7ae"]),
-    "light": dict(bg="#ffffff",panel="#f6f8fa",border="#d0d7de",fg="#24292f",muted="#606770",accent="#6e7781",levels=["#ebedf0","#d0d4da","#a6adb5","#7b848e","#505862"]),
+    "dark": dict(bg="#0d1117",panel="#161b22",border="#30363d",fg="#e6edf3",muted="#a1a7ae",accent="#79A7D8",levels=["#21262d","#263b51","#3a5673","#52779b","#7da7d0"]),
+    "light": dict(bg="#ffffff",panel="#f6f8fa",border="#d0d7de",fg="#24292f",muted="#606770",accent="#365D87",levels=["#ebedf0","#dbe8f4","#b7cce0","#7598ba","#426b94"]),
 }
 SANS="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif"
 MONO="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
